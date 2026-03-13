@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Quote Generator</title>
+    <style>
+      body {
+        background-color: #1a1a1a;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+      .container {
+        width: 70vw;
+        height: 30vh;
+        margin: 100px auto 30px auto;
+        text-align: center;
+        color: #1a1a1a;
+        background-color: whitesmoke;
+        border: 2px solid #2a2a2a;
+        border-radius: 10px;
+        padding: 20px;
+        transition: all 1s linear;
+      }
+      #text {
+        font-size: 1.5rem;
+        transition: all 1s linear;
+      }
+
+      #btn-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #btn {
+        padding: 10px 15px;
+        background-color: transparent;
+        color: #fff;
+        border: 2px solid white;
+        font-weight: bold;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s linear;
+      }
+
+      #btn:hover {
+        border: 2px solid green;
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="text">Honesty is the best policy.</h1>
+    </div>
+    <div id="btn-div">
+      <button id="btn">Generate Quote</button>
+    </div>
+
+    <script src="./randomQuote.js"></script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+const quotes = [
+    'The best way to predict the future is to create it.',
+    'Do what you can, with what you have, where you are.',
+    'Success is not final, failure is not fatal: It is the courage to continue that counts.',
+    'Don\'t watch the clock; do what it does. Keep going.',
+    'Believe you can and you\'re halfway there.',
+    'The harder you work for something, the greater you\'ll feel when you achieve it.',
+    'Dream big and dare to fail.',
+    'Don\'t wait for opportunity. Create it.',
+    'It always seems impossible until it\'s done.',
+    'Push yourself, because no one else is going to do it for you.',
+    'Great things never come from comfort zones.',
+    'Success doesn\'t just find you. You have to go out and get it.',
+    'The secret of getting ahead is getting started.',
+    'Do something today that your future self will thank you for.',
+    'Little things make big days.',
+    'Don\'t stop when you\'re tired. Stop when you\'re done.',
+    'You don\'t have to be great to start, but you have to start to be great.',
+    'Dream it. Wish it. Do it.',
+    'Success is the sum of small efforts repeated day in and day out.',
+    'Opportunities don\'t happen. You create them.',
+    'Failure is not the opposite of success; it\'s part of success.',
+    'Hard work beats talent when talent doesn\'t work hard.',
+    'The only limit to our realization of tomorrow is our doubts of today.',
+    'Believe in yourself and all that you are.',
+    'Your limitation—it\'s only your imagination.',
+    'Sometimes later becomes never. Do it now.',
+    'Don\'t limit your challenges. Challenge your limits.',
+    'Wake up with determination. Go to bed with satisfaction.',
+    'Be fearless in the pursuit of what sets your soul on fire.',
+    'Success is not for the lazy.',
+    'You are capable of more than you know.',
+    'If it doesn\'t challenge you, it won\'t change you.',
+    'Hustle in silence and let your success make the noise.',
+    'The pain you feel today will be the strength you feel tomorrow.',
+    'Don\'t quit. Suffer now and live the rest of your life as a champion.',
+    'Your only limit is you.',
+    'Sometimes we\'re tested not to show our weaknesses, but to discover our strengths.',
+    'Work hard in silence. Let success be your noise.',
+    'Don\'t be afraid to give up the good to go for the great.',
+    'The key to success is to focus on goals, not obstacles.',
+    'The best view comes after the hardest climb.',
+    'Stay positive, work hard, make it happen.',
+    'Success is not about luck, it\'s about effort.',
+    'The future depends on what you do today.',
+    'Your dreams don’t work unless you do.',
+    'Don\'t stop until you\'re proud.',
+    'Focus on being productive instead of busy.',
+    'Small steps in the right direction can turn out to be the biggest step of your life.',
+    'Act as if what you do makes a difference. It does.',
+    'You are stronger than you think.',
+    'Start where you are. Use what you have. Do what you can.'
+];
+
+const text = document.getElementById('text');
+const button = document.getElementById('btn');
+
+button.addEventListener('click', () => {
+    let idx = Math.floor(Math.random() * quotes.length);
+    text.textContent = quotes[idx];
+});
